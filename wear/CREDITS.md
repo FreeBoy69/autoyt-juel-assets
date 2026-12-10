@@ -89,7 +89,7 @@ The changes are ours; the garments are theirs. Thank you to every author.
 | `gi.glb` | martial-arts gi (from "Gi One") | brkurt | CC BY | http://www.makehumancommunity.org/node/63 |
 | `thobe.glb` | thobe (from "male Arabic Dress White Simple") | abumeqbel | CC0 | http://www.makehumancommunity.org/node/225 |
 | `bisht.glb` | bisht cloak (from "Arabic Male gown Abaya") | abumeqbel | CC0 | http://www.makehumancommunity.org/node/226 |
-| `kilt.glb` | kilt (from "Elvs Male Kilt 1") | Elvaerwyn | CC BY | http://www.makehumancommunity.org/node/1797 |
+| `kilt.glb` | kilt (from "Elvs Male Kilt 1"; its tartan is ours, its belt taken off) | Elvaerwyn | CC BY | http://www.makehumancommunity.org/node/1797 |
 | `kilt_hose.glb` | kilt hose (from "Kilt Hose") | namuhekam | CC0 | http://www.makehumancommunity.org/node/3184 |
 | `poncho.glb` | poncho (from "Big Desert Poncho") | brkurt | CC BY | http://www.makehumancommunity.org/node/64 |
 | `germanic.glb` | Germanic outfit (from "Germanic/Viking clothes") | Aethelraed_Unraed | CC0 | http://www.makehumancommunity.org/node/144 |
