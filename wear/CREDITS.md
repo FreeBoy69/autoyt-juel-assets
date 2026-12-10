@@ -2,7 +2,7 @@
 
 Every file here is one piece Juel can wear, fitted to his body and skinned to his skeleton.
 
-## Made for AutoYT
+## Made for Vuma
 
 Made from Juel's own body, so they fit him exactly:
 `longsleeve.glb` (long-sleeve tee), `tank.glb` (tank top), `beanie.glb` (beanie), `cap.glb` (baseball cap), `headband.glb` (headband).
@@ -106,6 +106,13 @@ The changes are ours; the garments are theirs. Thank you to every author.
 | `knitted_hat.glb` | knitted hat (from "Knitted Hat 01") | Mindfront | CC BY | http://www.makehumancommunity.org/node/745 |
 | `ankh_collar.glb` | ankh pendant (from "ankh_collar") | JALdMIC | CC BY | http://www.makehumancommunity.org/node/2994 |
 | `scarf.glb` | scarf (from "Blue scarf") | culturalibre | CC0 | http://www.makehumancommunity.org/node/2545 |
+| `tiered_dress.glb` | flowery dress (from "Dress with Tiered Skirt") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1640 |
+| `halter_dress.glb` | halter dress (from "Knee-length Halter Dress") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1853 |
+| `camisole_top.glb` | camisole (from "Camisole Top") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1726 |
+| `halter_top.glb` | halter top (from "Turtleneck Halter Top") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1642 |
+| `long_cardigan.glb` | long cardigan (from "F Cardigan Long Open Front") | Mindfront | CC BY | http://www.makehumancommunity.org/node/1528 |
+| `off_shoulder_top.glb` | off-shoulder top (from "off-shoulder long-sleeve top") | punkduck | CC BY | http://www.makehumancommunity.org/node/791 |
+| `double_breasted.glb` | double-breasted suit (from "Mens' Double-breasted Suit") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1740 |
 
 Licences: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), CC BY as published in the
 [MakeHuman community asset library](http://www.makehumancommunity.org/content/user_contributed_assets.html), and
