@@ -56,7 +56,7 @@ The changes are ours; the garments are theirs. Thank you to every author.
 | `socks.glb` | socks (from "crude high socks") | Joel Palmius | CC0 | http://www.makehumancommunity.org/node/25 |
 | `boots.glb` | boots (from "hero boots 1") | culturalibre | CC0 | http://www.makehumancommunity.org/node/2081 |
 | `shoes.glb` | leather shoes (from "ankle boots male") | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1743 |
-| `santa_hat.glb` | Santa hat (from "xmas cap") | Joel Palmius | CC0 | http://www.makehumancommunity.org/node/520 |
+| `santa_hat.glb` | Santa hat (from "SR Santa Hat 01 Christmas XMAS") | spamrakuen | CC0 | http://www.makehumancommunity.org/node/3608 |
 | `flat_cap.glb` | flat cap (from "newsboy cap") | jujube | CC0 | http://www.makehumancommunity.org/node/78 |
 | `bucket_hat.glb` | bucket hat (from "unraed cloche hat") | Aethelraed_Unraed | CC0 | http://www.makehumancommunity.org/node/582 |
 | `glasses_3d.glb` | 3D glasses (from "3d glasses") | EWS | CC0 | http://www.makehumancommunity.org/node/1233 |
